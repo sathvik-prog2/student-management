@@ -1,0 +1,79 @@
+/* src/styles/themes.css */
+
+/* Global Default Theme Variables (Light Mode, Premium Stripe/Apple Preset) */
+:root {
+  --font-family: 'Poppins', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --transition-speed: 0.3s;
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --border-radius-sm: 8px;
+  --border-radius-md: 14px;
+  --border-radius-lg: 20px; /* SaaS standard */
+  --border-radius-full: 9999px;
+
+  /* Premium Light Theme */
+  --bg-primary: #F5F5F7; /* Apple gray */
+  --bg-surface: #FFFFFF;
+  --bg-sidebar: #FFFFFF;
+  --text-sidebar: #111111;
+  --text-sidebar-hover: #10B981; /* Emerald accent */
+  --border-color: #E5E7EB;
+  
+  --primary: #111111; /* Notion dark primary */
+  --primary-hover: #222222;
+  --secondary: #444444;
+  --accent: #10B981; /* Emerald green */
+  --success: #10B981;
+  --warning: #F59E0B;
+  --danger: #EF4444;
+  --danger-hover: #DC2626;
+  --info: #0D9488; /* Teal info instead of blue */
+
+  --text-main: #111111;
+  --text-muted: #6B7280;
+  --text-inverse: #FFFFFF;
+  
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.08); /* Premium SaaS soft shadow */
+  --shadow-glow: 0 0 15px rgba(16, 185, 129, 0.15);
+
+  --glass-bg: rgba(255, 255, 255, 0.75);
+  --glass-border: rgba(255, 255, 255, 0.4);
+  --glass-blur: 12px;
+
+  --bg-image-opacity: 0;
+}
+
+/* Dark Mode Overrides */
+[data-theme-mode="dark"] {
+  --bg-primary: #0A0D14; /* Deep premium slate */
+  --bg-surface: #121824;
+  --bg-sidebar: #0C0F17;
+  --text-sidebar: #E5E7EB;
+  --text-sidebar-hover: #10B981;
+  --border-color: #1F2937;
+
+  --primary: #FFFFFF; /* High contrast primary */
+  --primary-hover: #E5E7EB;
+  --secondary: #9CA3AF;
+  --accent: #10B981; /* Glowing Emerald */
+  --success: #10B981;
+  --warning: #F59E0B;
+  --danger: #EF4444;
+  --danger-hover: #DC2626;
+  --info: #0D9488;
+
+  --text-main: #F9FAFB;
+  --text-muted: #9CA3AF;
+  --text-inverse: #111111;
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.3);
+  --shadow-glow: 0 0 20px rgba(16, 185, 129, 0.25);
+
+  --glass-bg: rgba(18, 24, 36, 0.8);
+  --glass-border: rgba(255, 255, 255, 0.05);
+
+  --bg-image-opacity: 0.18;
+}
